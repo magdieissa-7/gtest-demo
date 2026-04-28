@@ -1,0 +1,11 @@
+FactorizeTest.EdgeCaseOne 1 0.00663883
+FactorizeTest.PrimeNumber 1 0.00458446
+FactorizeTest.CompositeNumber60 1 0.00419167
+FactorizeTest.PowerOfPrime8 1 0.00364442
+FactorizeTest.PowerOfPrime27 1 0.00342633
+FactorizeTest.TwoDistinctPrimes 1 0.00317421
+FactorizeTest.LargeComposite 1 0.00308604
+FactorizeTest.LargePrime 1 0.00296271
+FactorizeTest.SmallestPrime 1 0.00292263
+FactorizeTest.ProductOfTwoPrimes 1 0.00278287
+---

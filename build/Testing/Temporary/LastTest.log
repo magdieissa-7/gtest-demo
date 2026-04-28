@@ -1,0 +1,273 @@
+Start testing: Apr 28 13:55 EEST
+----------------------------------------------------------
+1/10 Testing: FactorizeTest.EdgeCaseOne
+1/10 Test: FactorizeTest.EdgeCaseOne
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.EdgeCaseOne" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.EdgeCaseOne" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.EdgeCaseOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.EdgeCaseOne
+[       OK ] FactorizeTest.EdgeCaseOne (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.EdgeCaseOne" end time: Apr 28 13:55 EEST
+"FactorizeTest.EdgeCaseOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/10 Testing: FactorizeTest.PrimeNumber
+2/10 Test: FactorizeTest.PrimeNumber
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.PrimeNumber" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.PrimeNumber" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.PrimeNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.PrimeNumber
+[       OK ] FactorizeTest.PrimeNumber (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.PrimeNumber" end time: Apr 28 13:55 EEST
+"FactorizeTest.PrimeNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/10 Testing: FactorizeTest.CompositeNumber60
+3/10 Test: FactorizeTest.CompositeNumber60
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.CompositeNumber60" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.CompositeNumber60" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.CompositeNumber60
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.CompositeNumber60
+[       OK ] FactorizeTest.CompositeNumber60 (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.CompositeNumber60" end time: Apr 28 13:55 EEST
+"FactorizeTest.CompositeNumber60" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: FactorizeTest.PowerOfPrime8
+4/10 Test: FactorizeTest.PowerOfPrime8
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.PowerOfPrime8" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.PowerOfPrime8" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.PowerOfPrime8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.PowerOfPrime8
+[       OK ] FactorizeTest.PowerOfPrime8 (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.PowerOfPrime8" end time: Apr 28 13:55 EEST
+"FactorizeTest.PowerOfPrime8" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: FactorizeTest.PowerOfPrime27
+5/10 Test: FactorizeTest.PowerOfPrime27
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.PowerOfPrime27" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.PowerOfPrime27" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.PowerOfPrime27
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.PowerOfPrime27
+[       OK ] FactorizeTest.PowerOfPrime27 (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.PowerOfPrime27" end time: Apr 28 13:55 EEST
+"FactorizeTest.PowerOfPrime27" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: FactorizeTest.TwoDistinctPrimes
+6/10 Test: FactorizeTest.TwoDistinctPrimes
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.TwoDistinctPrimes" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.TwoDistinctPrimes" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.TwoDistinctPrimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.TwoDistinctPrimes
+[       OK ] FactorizeTest.TwoDistinctPrimes (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.TwoDistinctPrimes" end time: Apr 28 13:55 EEST
+"FactorizeTest.TwoDistinctPrimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: FactorizeTest.LargeComposite
+7/10 Test: FactorizeTest.LargeComposite
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.LargeComposite" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.LargeComposite" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.LargeComposite
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.LargeComposite
+[       OK ] FactorizeTest.LargeComposite (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.LargeComposite" end time: Apr 28 13:55 EEST
+"FactorizeTest.LargeComposite" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/10 Testing: FactorizeTest.LargePrime
+8/10 Test: FactorizeTest.LargePrime
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.LargePrime" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.LargePrime" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.LargePrime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.LargePrime
+[       OK ] FactorizeTest.LargePrime (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.LargePrime" end time: Apr 28 13:55 EEST
+"FactorizeTest.LargePrime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/10 Testing: FactorizeTest.SmallestPrime
+9/10 Test: FactorizeTest.SmallestPrime
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.SmallestPrime" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.SmallestPrime" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.SmallestPrime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.SmallestPrime
+[       OK ] FactorizeTest.SmallestPrime (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.SmallestPrime" end time: Apr 28 13:55 EEST
+"FactorizeTest.SmallestPrime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/10 Testing: FactorizeTest.ProductOfTwoPrimes
+10/10 Test: FactorizeTest.ProductOfTwoPrimes
+Command: "/Users/magdykhaled/gtest-demo/build/test_prime" "--gtest_filter=FactorizeTest.ProductOfTwoPrimes" "--gtest_also_run_disabled_tests"
+Directory: /Users/magdykhaled/gtest-demo/build
+"FactorizeTest.ProductOfTwoPrimes" start time: Apr 28 13:55 EEST
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FactorizeTest.ProductOfTwoPrimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FactorizeTest
+[ RUN      ] FactorizeTest.ProductOfTwoPrimes
+[       OK ] FactorizeTest.ProductOfTwoPrimes (0 ms)
+[----------] 1 test from FactorizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FactorizeTest.ProductOfTwoPrimes" end time: Apr 28 13:55 EEST
+"FactorizeTest.ProductOfTwoPrimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 28 13:55 EEST

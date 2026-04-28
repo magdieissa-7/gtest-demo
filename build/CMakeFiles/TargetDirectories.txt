@@ -1,0 +1,5 @@
+/Users/magdykhaled/gtest-demo/build/CMakeFiles/prime_lib.dir
+/Users/magdykhaled/gtest-demo/build/CMakeFiles/test_prime.dir
+/Users/magdykhaled/gtest-demo/build/CMakeFiles/test.dir
+/Users/magdykhaled/gtest-demo/build/CMakeFiles/edit_cache.dir
+/Users/magdykhaled/gtest-demo/build/CMakeFiles/rebuild_cache.dir

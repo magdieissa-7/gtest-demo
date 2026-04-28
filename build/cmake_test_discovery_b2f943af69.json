@@ -1,0 +1,62 @@
+{
+  "tests": 10,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "FactorizeTest",
+      "tests": 10,
+      "testsuite": [
+        {
+          "name": "EdgeCaseOne",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 4
+        },
+        {
+          "name": "PrimeNumber",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 8
+        },
+        {
+          "name": "CompositeNumber60",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 12
+        },
+        {
+          "name": "PowerOfPrime8",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 16
+        },
+        {
+          "name": "PowerOfPrime27",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 20
+        },
+        {
+          "name": "TwoDistinctPrimes",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 24
+        },
+        {
+          "name": "LargeComposite",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 28
+        },
+        {
+          "name": "LargePrime",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 32
+        },
+        {
+          "name": "SmallestPrime",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 36
+        },
+        {
+          "name": "ProductOfTwoPrimes",
+          "file": "\/Users\/magdykhaled\/gtest-demo\/test_prime.cpp",
+          "line": 40
+        }
+      ]
+    }
+  ]
+}
